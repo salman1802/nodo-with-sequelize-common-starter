@@ -4,9 +4,9 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "start": "nodemon --exec babel-node app.js",
-    "start:dev": "pm2 start --interpreter babel-node app.js -n real-estate-6001",
-    "dev:reload": "pm2 reload real-estate-6001"
+    "start": "node init && nodemon --exec babel-node app.js",
+    "start:dev": "node init && pm2 start --interpreter babel-node app.js -n real-estate-6001",
+    "dev:reload": "node init && pm2 reload real-estate-6001"
   },
   "author": "",
   "license": "ISC",
