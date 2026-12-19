@@ -4,9 +4,9 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "start": "nodemon --exec babel-node app.js",
-    "start:dev": "pm2 start --interpreter babel-node app.js -n ci-cd-demo-3000",
-    "dev:reload": "pm2 reload ci-cd-demo-3000"
+    "start": "node init && nodemon --exec babel-node app.js",
+    "start:dev": "node init && pm2 start --interpreter babel-node app.js -n ci-cd-demo-3000",
+    "dev:reload": "node init && pm2 reload ci-cd-demo-3000"
   },
   "author": "",
   "license": "ISC",
